@@ -1,0 +1,13 @@
+[project]
+name = "quic-tool"
+version = "0.1.0"
+description = "Simple QUIC client/server test tool"
+requires-python = ">=3.10"
+
+dependencies = [
+  "aioquic==1.2.0",
+  "cryptography==42.0.8",
+]
+
+[tool.ruff]
+line-length = 100
